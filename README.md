@@ -2,8 +2,8 @@
 
 **Live site:** the 3D garage opens first. Every part of a 2018 Mercedes-AMG CLS 63 S tells part of my story: views, brands, skills, formats and how to reach me.
 
-- `index.html` is the interactive 3D garage (three.js)
-- `portfolio.html` is the scrolling portfolio page
+- `index.html` is the whole portfolio: an interactive 3D garage (three.js)
+- `privacy.html` is the privacy note
 
 ## Credits and licences
 
